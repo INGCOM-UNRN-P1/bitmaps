@@ -123,3 +123,36 @@ Basándose en el informe de mejoras (`mejoras.md`), las siguientes funcionalidad
 3. **Transformaciones geométricas** (rotación, escalado)
 
 Esta versión establece una base sólida para estas futuras expansiones manteniendo la simplicidad y calidad del código original.
+
+## [2027-A.0] - 2026-12-02
+
+### Agregado
+
+- **ejercicio**: agregar ejemplo_paleta para visualizacion de colores (`9c732bd`)
+- **bitmap**: agregar paleta de colores predefinida y funciones auxiliares (`4dab085`)
+
+### Corregido
+
+- **build**: corregir nombres de libreria e includes en Makefiles (`bcfade3`)
+
+### Documentación
+
+- **readme**: actualizar información de contacto (`8a3288b`)
+- actualizar README, registrar CHANGELOG y propuesta de mejoras (`d8df1ac`)
+
+### Mantenimiento
+
+- make test en Linux y en Windows con MSYS2 UCRT64 (N-LIBRERIAS-03) (`9cce758`)
+- **demo**: actualizar imagen generada gradiente.bmp (`6859e61`)
+- ignorar binarios y archivos generados en .gitignore (`f90461d`)
+- **bitmap**: agregar suite de pruebas avanzadas y targets de test (`4a4cbf5`)
+
+### Otros
+
+- agregado ejemplo (`3c03207`)
+- renombrado a libbitmap (`de2bada`)
+- aclaracion en el readme (`8495904`)
+- removidos extras de la plantilla que no tienen sentido en la librería (`ffa8344`)
+- version 1 (`ba2088a`)
+- version cero de la librería (`1baa91d`)
+- Initial commit (`76e2cb9`)
